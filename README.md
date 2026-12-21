@@ -149,7 +149,7 @@ preto.
 | Produto | Repositório | Estado |
 |---|---|---|
 | Clarim — Kids Game Hub | [`ElCamargo/KidsGameHub`](https://github.com/ElCamargo/KidsGameHub) | na Google Play (`br.com.elcamargo.clarim`) e no navegador, código público |
-| elcamargo-ai-flow | [`ElCamargo/elcamargo-ai-flow`](https://github.com/ElCamargo/elcamargo-ai-flow) | publicado, MIT |
+| kiwami-ai-flow | [`ElCamargo/kiwami-ai-flow`](https://github.com/ElCamargo/kiwami-ai-flow) | publicado, MIT |
 | Proteger os Doces | `ElCamargo/CandyDefense` | privado, no ar em `protegerosdoces.elcamargo.com.br` (Cloudflare Pages), fora da loja |
 | Collectors Community | `ElCamargo/CollectorsCommunityApp` | privado, v1 em piloto privado no Android; v2 (catálogo visual) planejada |
 
