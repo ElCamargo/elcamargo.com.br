@@ -316,7 +316,7 @@ section { padding: 56px 0; }
   color: var(--tinta-fraca);
 }
 .rotulo::after { content: ""; flex: 1; height: 2px; background: var(--viga); }
-h2.titulo { font: 600 clamp(25px, 3.3vw, 33px)/1.15 var(--serif); letter-spacing: -.7px; margin: 0 0 10px; max-width: 22ch; }
+.titulo { font: 600 clamp(25px, 3.3vw, 33px)/1.15 var(--serif); letter-spacing: -.7px; margin: 0 0 10px; max-width: 22ch; }
 .chamada { font: 400 17px/1.6 var(--sans); color: var(--tinta-fraca); margin: 0 0 28px; max-width: 64ch; }
 
 p { margin: 0 0 15px; max-width: 68ch; }

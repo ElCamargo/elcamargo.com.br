@@ -4,7 +4,7 @@ Site institucional da **ElCamargo Soluções em TI LTDA**, de Blumenau/SC.
 
 ## Sem build, de propósito
 
-Duas páginas HTML (mais um redirecionamento e a 404) e uma folha de estilo. Sem
+Três páginas HTML (mais um redirecionamento e a 404) e uma folha de estilo. Sem
 npm, sem framework, sem etapa de compilação — o GitHub Pages serve os arquivos
 direto da `main`, e editar o site é abrir o arquivo e salvar.
 
@@ -19,10 +19,11 @@ seguir também.
 
 ```
 index.html    início, produtos, como trabalhamos, contato
+jogos.html    todos os jogos: jogar no navegador e instalar
 clarim.html    a página do Clarim, com os links do app
 lumus.html    só redireciona: o produto se chamou Lumus até 07/09/2026
 404.html      a página de erro; o Pages a serve em qualquer caminho que não existe
-sitemap.xml   as duas páginas (o lumus.html fica de fora)
+sitemap.xml   as três páginas (o lumus.html fica de fora)
 robots.txt    libera tudo e aponta para o sitemap
 style.css     a folha, comentada
 fontes/       os .woff2, a licença OFL e o LEIA-ME
