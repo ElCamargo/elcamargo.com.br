@@ -407,11 +407,14 @@ ul.trilhas li::before {
 }
 ul.trilhas strong { color: var(--tinta); font-weight: 600; }
 
+.copiado { position: fixed; left: 50%; bottom: 24px; translate: -50% 0; z-index: 9; width: max-content; max-width: calc(100vw - 32px); margin: 0; padding: 12px 18px; background: var(--ouro); color: #1A1410; font: 600 15px/1.4 var(--sans); animation: copiado .25s ease-out; }
+@keyframes copiado { from { opacity: 0; translate: -50% 12px; } }
+
 /* ---------- o rodapé ---------- */
 footer.rodape { background: var(--viga); color: #CFC4BB; padding: 46px 0 40px; }
 footer.rodape .colunas {
   display: grid; gap: 30px;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
 }
 footer.rodape .assinatura { max-width: 30ch; }
 footer.rodape .assinatura .marca, footer.rodape .assinatura .marca:hover { color: #FBF9F4; }

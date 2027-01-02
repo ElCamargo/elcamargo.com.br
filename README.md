@@ -26,6 +26,7 @@ lumus.html    só redireciona: o produto se chamou Lumus até 07/09/2026
 sitemap.xml   as três páginas (o lumus.html fica de fora)
 robots.txt    libera tudo e aponta para o sitemap
 style.css     a folha, comentada
+contato.js    o clique no e-mail também copia o endereço
 fontes/       os .woff2, a licença OFL e o LEIA-ME
 CNAME         elcamargo.com.br
 ```
